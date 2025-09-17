@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FERCHO</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+    <style>
+      body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Cantarell, 'Helvetica Neue', Arial, 'Noto Sans', 'Apple Color Emoji', 'Segoe UI Emoji'; }
+      .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+      .card { background:#fff; border:1px solid #eee; border-radius:16px; padding:16px; box-shadow: 0 6px 20px rgba(0,0,0,.06); }
+      .btn { background:#3498DB; border:none; color:#fff; padding:10px 16px; border-radius:12px; cursor:pointer; font-weight:600; }
+      .btn.secondary { background:#2ECC71; }
+      .btn.ghost { background:#f3f4f6; color:#111; }
+      .grid { display:grid; gap:12px; }
+      .grid.two { grid-template-columns: 1fr 1fr; }
+      .field { display:flex; flex-direction:column; gap:6px; }
+      .input { border:1px solid #ddd; border-radius:10px; padding:10px 12px; }
+      .pill { display:inline-block; padding:6px 10px; background:#f3f4f6; border-radius:999px; font-size:12px; }
+      .list { display:flex; flex-direction:column; gap:10px; }
+      header.topbar { display:flex; align-items:center; justify-content:space-between; padding:12px 16px; border-bottom:1px solid #eee; position:sticky; top:0; background:#fff; z-index:10; }
+      header .logo { font-weight:900; letter-spacing:1px; }
+      .fab { position:fixed; right:20px; bottom:20px; }
+      #root { min-height: 100vh; background: #fafafa; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
